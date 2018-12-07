@@ -11,7 +11,7 @@ A program bemenetének leírása, azon belül a menetszámok 1.1 alfejezetben l�
 
 # 1.fejezet - Bemenet
 ### 1.1.alfejezet - Menetbeállítás
-A program nagy része egyetlenegy ciklusban fut le. A „k” segédváltozóval beállítható, hogy egy játék hány menetből álljon. Jelenleg 3-ra állítottuk, de tetszőlegesen változtatható.
+A program nagy része egyetlen egy ciklusban fut le. A „k” segédváltozóval beállítható, hogy egy játék hány menetből álljon. Jelenleg 3-ra állítottuk, de ez tetszőlegesen változtatható.
 ### 1.2.alfejezet - Játékosok
 A programban még egy ciklus van „j” segédváltozóval, ami a játékosok számával egyenlő. Ez ebben az esetben fixen 2 ember.
 A mintákkal kapcsolatban érdemes megjegyezni, hogy egyesével vannak megadva, ráadásul két különböző színnel, első játékos kék színnel, a második viszont pirossal azért, hogy könnyebben meg lehessen különböztetni őket egymástól a játék során.
