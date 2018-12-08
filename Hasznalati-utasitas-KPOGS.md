@@ -10,7 +10,7 @@
 #### a gyík megeszi a papírt,
 #### a papír cáfolja Spockot,
 #### és mint általában, a kő eltöri az ollót. 
-A játék **3 menetből** áll, azalatt kell pontokat gyűjteni, és akinek a végén a legtöbb van, ő lesz a nyertes. A menet **két dobásból** áll, egyszer az egyik, másodszor a másik ember dob. Maga a dobás úgy néz ki, hogy megrázza, az első játékos a Raspberryt, ami kidob egy random (jelenleg kék) mintát, ezzel fog tudni versenyezni a második játékos ellen. Ezután a második ember rázza meg az eszközt, megkapja ő is a saját, (jelenleg piros) figuráját. A 3. menet után a kijelzőn látható lesz az **állás**. Természetesen előfordulhat **döntetlen** eset is, ekkor senki sem kap pontot. 
+A játék **3 menetből** áll, azalatt kell pontokat gyűjteni, és akinek a végén a legtöbb van, ő lesz a nyertes. A menet **két dobásból** áll, egyszer az egyik, másodszor a másik ember dob. Maga a dobás úgy néz ki, hogy megrázza, az első játékos a Raspberryt, ami kidob egy random (jelenleg kék) mintát, ezzel fog tudni versenyezni a második játékos ellen. Ezután a második ember rázza meg az eszközt, megkapja ő is a saját, (jelenleg piros) figuráját. A 3. menet után a kijelzőn látható lesz, hogy ki **nyert**. 
 ### Fontos tudnivalók a Raspberry használatáról
 *	Bekapcsolás után nyissa meg a programot és a fejlécben lévő nyíl megnyomásával elindul a játék.
 *	Az eszköz nem vízálló, nem porálló, nem törésálló.
