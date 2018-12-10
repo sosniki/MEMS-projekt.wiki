@@ -18,5 +18,5 @@ A mintákkal kapcsolatban érdemes megjegyezni, hogy egyesével vannak megadva, 
 # 2.fejezet - Folyamat
 A mintákat számokhoz rendeltük, amiket az előre definiált random függvénnyel választunk ki, hogy ki milyen ábrát játszik majd meg a menet során. Ez a "random" a gyorsulásmérőhöz van kötve, tehát, amikor rázzák, akkor indul el a véletlenszám generálás.
 # 3.fejezet - Eredmény
-A menetek végén mindig van kiértékelés, hogy ki hányat nyert eddig. A fő cikluson kívül a legvégén kerül kiíratásra a végleges eredmény a ledek segítségével.
+A fő cikluson kívül a legvégén kerül kiíratásra a végleges eredmény a ledek segítségével, valamint e-mailben is értesülünk az aktuális játék végkimeneteléről.
 
